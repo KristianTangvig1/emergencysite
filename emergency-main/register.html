@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/custom.css" />
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/general.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/burger.css" />
+    <link rel="stylesheet" href="css/cards.css" />
+    <link rel="stylesheet" href="css/form.css" />
+    <link rel="icon" type="image/png" href="img/fav.png" />
+    <title>Emergency Site</title>
+  </head>
+  <body id="register">
+    <header>
+      <nav>
+        <div id="logotype-wrapper" class="logo">
+          <a href="index.html"> LOGO-TYPE </a>
+        </div>
+        <ul class="menu">
+          <li><a class="menuItem" href="instruction.html">Nærkontakt </a></li>
+          <li><a class="menuItem" href="register.html">Indberet</a></li>
+        </ul>
+        <button class="burger">
+          <span class="line"></span>
+          <span class="line"></span>
+          <span class="line"></span>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <h1>INDBERET</h1>
+      <section id="form-section">
+        <article id="form-info">
+          <h2>Indberet symptomer</h2>
+          <p>Tekst</p>
+        </article>
+        <form id="webform">
+          <fieldset>
+            <legend><h2>Informationer</h2></legend>
+            <link rel="javascript" href="js/register.js" />
+            <label for="fornavn">Fornavn</label>
+            <input type="text" name="fornavn" id="fornavn" />
+            <p class="error-message">Venligst indtast en værdi</p>
+
+            <label for="efternavn">Efternavn</label>
+            <input type="text" name="efternavn" id="efternavn" />
+            <p class="error-message">Venligst indtast en værdi</p>
+
+            <label for="telefon">Mobilnummer</label>
+            <input type="tel" name="telefon" id="telefon" />
+            <p class="error-message">Venligst indtast en værdi</p>
+
+            <label for="vejnavn">Adresse eller Vejnavn</label>
+            <input type="text" name="vejnavn" id="vejnavn" />
+            <p class="error-message">Venligst indtast en værdi</p>
+
+            <label for="meld">Opleves det selv eller en på anden?</label>
+            <select name="meld" id="meld">
+              <option value="">--Vælg omhandlende person--</option>
+              <option value="selv">Mig selv</option>
+              <option value="anden">En anden</option>
+            </select>
+            <p class="error-message">Venligst vælg den omhandlende person</p>
+
+            <label for="symptomer">Vælg symptomer (2-4)</label>
+            <label for="symptomer"
+              >Ondt i ryggen<input
+                type="checkbox"
+                name="symptomer"
+                value="symptomer"
+            /></label>
+            <label for="symptomer"
+              >Dårligt syn<input
+                type="checkbox"
+                name="symptomer"
+                value="symptomer"
+            /></label>
+            <label for="symptomer"
+              >Større trang til at spise kød<input
+                type="checkbox"
+                name="symptomer"
+                value="symptomer"
+            /></label>
+            <label for="symptomer"
+              >Dårlige knæ<input
+                type="checkbox"
+                name="symptomer"
+                value="symptomer"
+            /></label>
+            <p class="error-message">Venligst vælg 2 til 4 symptomer</p>
+          </fieldset>
+        </form>
+      </section>
+      <section id="form-summary">
+        <h2>Summary</h2>
+        <article>
+          <p class="placeholder">Opsummering</p>
+        </article>
+      </section>
+    </main>
+    <footer>
+      <nav class="some">
+        <ul>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+        </ul>
+      </nav>
+      <nav class="another">
+        <ul>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+        </ul>
+      </nav>
+      <nav class="yetanother">
+        <ul>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+          <li><a href="">link</a></li>
+        </ul>
+      </nav>
+    </footer>
+    <script src="js/burger.js"></script>
+    <!-- <script src="js/main.js"></script> -->
+  </body>
+</html>
